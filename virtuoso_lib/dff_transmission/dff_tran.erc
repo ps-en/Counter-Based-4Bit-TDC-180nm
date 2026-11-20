@@ -1,0 +1,14 @@
+
+***** Begin Label Report *****
+
+ Label in cell 'dff_transmission layout analog_special':
+  info: Assign pin label "GND" at (50.6350, 34.5250) to layer `M1term'.
+  info: Assign pin label "CLRB" at (50.6300, 38.9850) to layer `M1term'.
+  info: Assign pin label "CLK" at (50.6200, 39.7350) to layer `M1term'.
+  info: Assign pin label "D" at (50.6150, 40.5700) to layer `M1term'.
+  info: Assign pin label "VDD" at (50.6150, 45.5750) to layer `M1term'.
+  info: Assign pin label "Q" at (74.0000, 39.6500) to layer `M1term'.
+  info: Assign pin label "QB" at (73.9300, 40.8050) to layer `M1term'.
+
+***** End of Label Report *****
+

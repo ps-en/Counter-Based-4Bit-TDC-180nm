@@ -1,0 +1,14 @@
+
+***** Begin Label Report *****
+
+ Label in cell 'lpw layout dvd':
+  info: Assign pin label "GND" at (11.8200, 8.8900) to layer `Metal1_p'.
+  info: Assign pin label "D" at (11.4200, 10.3200) to layer `Metal1_p'.
+  info: Assign pin label "C" at (11.4100, 10.8500) to layer `Metal1_p'.
+  info: Assign pin label "B" at (11.4100, 11.2200) to layer `Metal1_p'.
+  info: Assign pin label "A" at (11.4100, 11.7000) to layer `Metal1_p'.
+  info: Assign pin label "VDD" at (11.8200, 13.2400) to layer `Metal1_p'.
+  info: Assign pin label "OUT" at (15.9300, 11.1400) to layer `Metal1_p'.
+
+***** End of Label Report *****
+
