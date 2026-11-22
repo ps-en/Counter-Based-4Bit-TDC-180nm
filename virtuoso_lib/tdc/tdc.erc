@@ -1,0 +1,17 @@
+
+***** Begin Label Report *****
+
+ Label in cell 'tdc layout amsd_tp':
+  info: Assign pin label "GND" at (89.6100, 60.0450) to layer `M6term'.
+  info: Assign pin label "VDD" at (89.2800, 85.5950) to layer `M6term'.
+  info: Assign pin label "CLRB" at (66.0700, 64.9000) to layer `M1term'.
+  info: Assign pin label "STOP" at (66.0700, 65.6500) to layer `M1term'.
+  info: Assign pin label "START" at (66.0700, 79.7150) to layer `M1term'.
+  info: Assign pin label "REF" at (88.5350, 75.2400) to layer `M1term'.
+  info: Assign pin label "Q1" at (119.7650, 64.9500) to layer `M1term'.
+  info: Assign pin label "Q3" at (119.7650, 79.6200) to layer `M1term'.
+  info: Assign pin label "Q2" at (142.5900, 64.9500) to layer `M1term'.
+  info: Assign pin label "Q4" at (142.5900, 79.6200) to layer `M1term'.
+
+***** End of Label Report *****
+
